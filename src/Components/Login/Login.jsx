@@ -43,7 +43,8 @@ const Login = () => {
                     <label htmlFor="password">Password</label>
                     <input type="password" name="password" id="password" onChange={handleChange} placeholder=""/>
                     <div className="forgot">
-                        <a rel="noopener noreferrer" href="/forgotpassword">Forgot Password ?</a>
+                        
+                        <Link to={"/forgotpassword"}>Forgot Password ?  </Link>
                     </div>
                 </div>
                 <button type='submit' className="sign">Sign in</button>
@@ -65,7 +66,8 @@ const Login = () => {
             </button>
             </div>
             <p className="signup">Don't have an account?
-                <a rel="noopener noreferrer" href="/signup" className="">Sign up</a>
+              
+                <Link to={"/signup"}>Sign Up</Link>
             </p>
         </div>
     </div>

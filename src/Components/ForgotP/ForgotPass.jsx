@@ -60,7 +60,8 @@ const ForgotPass = () => {
 
       <p class="signup-link">
         Don't have an account?
-        <a href="/signup" class="signup-link link"> Sign up now</a>
+        
+        <Link  to={"/signup"} class="signup-link link">Sign up now</Link>
       </p>
     </div>
     </div>

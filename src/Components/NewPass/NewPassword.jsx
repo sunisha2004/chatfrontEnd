@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import route from '../route';
 import axios from 'axios';
 import './NewPassword.scss';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 const NewPassword = () => {
     const email=localStorage.getItem('email'); 
@@ -41,10 +41,13 @@ const NewPassword = () => {
 
       <button className="submit" onClick={handleSubmit}>Submit</button>
       <p className="signin">
-        Already have an account? <a href="/login">Signin</a>
+        Already have an account? <Link to={"/login"}>Signin</Link>
       </p>
     </form>
    </div>
+
+
+
   );
 };
 

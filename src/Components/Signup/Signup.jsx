@@ -169,9 +169,9 @@ const Signup = () => {
       </button>
 
       <div className="form-footer">
-        <a className="login-link" href="/login">
+        <Link className="login-link" to={"/login"}>
           Already have an account? <span>Login</span>
-        </a>
+        </Link>
       </div>
     </form>
     </div>
